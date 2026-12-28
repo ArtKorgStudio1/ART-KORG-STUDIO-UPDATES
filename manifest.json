@@ -1,6 +1,6 @@
 {
-  "version": "0.20.8",
-  "package_url": "https://github.com/ArtKorgStudio1/ART-KORG-STUDIO-UPDATES/releases/download/v0.20.8/ART_KORG_STUDIO_v0.20.8.zip",
-  "sha256": "4bdaf7e4bcf9559640fb7ec75b3ddab249164a4701059af7241b2332801da5ff",
-  "notes": "Stabilna verzija ART KORG STUDIO 0.20.8."
+  "version": "0.21.0-TEST",
+  "package_url": "https://github.com/ArtKorgStudio1/ART-KORG-STUDIO-UPDATES/releases/download/v0.21.0-TEST/ART_KORG_STUDIO_v0.21.0_TEST.zip",
+  "sha256": "dd7ae3b2c5eed3d66ae2f4f8a07587fe049b2a588eef0eb0978cba25586d3b1f",
+  "notes": "Testno ažuriranje ART KORG STUDIO 0.21.0 preko GitHub-a."
 }
